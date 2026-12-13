@@ -17,9 +17,9 @@ jobs:
           java-version: 17
       - uses: gradle/actions/setup-gradle@v4
       - name: Çekirdek testler
-        run: ./gradlew :core:test
+        run: bash ./gradlew :core:test
       - name: Debug APK
-        run: ./gradlew :app:assembleDebug
+        run: bash ./gradlew :app:assembleDebug
       - uses: actions/upload-artifact@v4
         with:
           name: volkanhocam-debug-apk
